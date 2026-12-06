@@ -1,16 +1,31 @@
-# React + Vite
+#Pocket Expense Tracker
+Pocket Expense Tracker is a simple expense tracking application built with React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#Features
 
-Currently, two official plugins are available:
+1 Add income and expenses
+2  View your current balance
+3   Display transaction history
+4   Delete transactions
+5   Save transactions using local storage
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+#Technology Used
+1  React
+2  CSS
+3  HTML
 
-## React Compiler
+#Getting Started
+1  install dependencies using npm install.
+2  Start the development server using npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+#Issues and my opinion
 
-## Expanding the ESLint configuration
+I honestly really tried but this was in my opinion a horible attempt. If you run this website a blankpage is all that apears, i dont kmow how to fix it and my beloved tutor has really been too busy lately, so therefore i cant get screenshots of how it looks on the screens.
+This project however did show me one thing, which is that frontend development may really not be for me, but i would continue to persevere even if its hopeless.
+I know this is unprofessional and definitely not what i was asked to do, this part of the file may also not ever be read but its the most sincere part. 
+Problems are everywhere but im out of time and this is all i have.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+
